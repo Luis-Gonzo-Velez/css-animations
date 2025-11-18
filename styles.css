@@ -40,11 +40,18 @@ p {
   transform: translateY(-10px) scale(1.05);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
+
 .card-two:hover {
   transform: rotate(3deg) scale(1.05);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
+
 .card-three:hover {
   transform: translateY(-8px) skewX(-5deg);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-four:hover {
+  transform: translateX(-8px) rotate(-5deg);
+  box-shadow: 10px 20px 20px rgba(228, 207, 21, 0.822);
 }
